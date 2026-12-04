@@ -1,0 +1,1 @@
+Sube los archivos a la raíz del repositorio Precursores-2026 y sustituye los anteriores. El PDF contiene únicamente la ilustración original, sin QR, dirección web ni pie de página. El QR externo existente no cambia.
